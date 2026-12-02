@@ -116,17 +116,25 @@ Plan trajectories that branch over the possible contact times and join again aft
 **Among all best solutions of one problem, how do we find the one that is also best for a second goal?**<br>
 Consensus-based particles solve such bilevel problems without gradients, even if they are nonconvex, and with convergence guarantees. [[CB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
 
-**Can feedback control train a neural network with many competing losses?**<br>
-A controller measures each loss and adjusts its weight during training, like a thermostat adjusts the heating. [[M-HOF-Opt, AISTATS 2025]](https://arxiv.org/pdf/2403.13728.pdf)
+**If the lower-level problem is so nonconvex that we cannot trust its solution, can control theory help to overcome local minima?**<br>
+Turn the constraints into soft ones and let a feedback controller adapt their weights during training: this reshapes the loss landscape, so that the optimizer can leave a local minimum. [[M-HOF-Opt, AISTATS 2025]](https://arxiv.org/pdf/2403.13728.pdf)
 
-**In multi-level optimization, what if the levels mix discrete and continuous decisions?**<br>
-Combine reinforcement learning for the discrete choices with Bayesian optimization for the level below, for example to choose the steps of a machine learning pipeline and tune them. [[ReinBo, ECML-W 2019]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+**In multi-level optimization, what if discrete and continuous decision variables are mixed across the levels?**<br>
+Combine reinforcement learning with Bayesian optimization: one chooses the discrete structure, the other tunes the level below, for example the steps of a machine learning pipeline and their parameters. [[ReinBo, ECML-W 2019]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
 
 **How can we see the hidden state of a nonlinear system from its measurements?**<br>
 Physics-informed neural networks learn the coordinates in which an observer becomes simple. [[ACC 2023]](https://arxiv.org/pdf/2210.01476.pdf)
 
 **How does an agent learn to reach many goals, not only those it already reaches often?**<br>
 Reward diversity: maximize the entropy of the achieved goals together with the return. [[ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
+
+**Will a model still work on data from a place it has never seen?**<br>
+Separate what belongs to the domain from what belongs to the class [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf), select models across sites without sharing data [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48), and test under shifts created on purpose [[arXiv 2019]](https://arxiv.org/pdf/1906.02972.pdf).
+
+**How can we test causal discovery fairly if some causes are hidden?**<br>
+Generate test data that covers the whole space of causal models with hidden confounders. [[arXiv 2025]](https://arxiv.org/pdf/2503.09194)
+
+**Also:** variational inference for deep RL [[tutorial, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114), opinion dynamics [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf), robust tube MPC [[code]](https://github.com/smilesun/tube_mpc), functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf), multi-parameter persistent homology [[code]](https://github.com/smilesun/multi_parameter_persistence_homology_path_learning).
 
 The papers in the figure above are clickable; full list: [Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
 
