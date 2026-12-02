@@ -44,8 +44,8 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
     <text x="360" y="373" font-weight="bold">optimization: ReinBo</text>
     <text x="360" y="388" font-weight="bold">(ECML-W 2019)</text>
     <!-- control + statistics -->
-    <text x="360" y="437">inference for control</text>
-    <text x="360" y="451">(SSCI 2019),</text>
+    <text x="360" y="437">variational inference</text>
+    <text x="360" y="451">for deep RL (SSCI 2019),</text>
     <text x="360" y="465">nonlinear observers</text>
     <text x="360" y="479">(ACC 2023),</text>
     <text x="360" y="493">sparse-reward RL</text>
@@ -69,9 +69,9 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
     <text x="565" y="430">(ICLR-W 2021),</text>
     <text x="565" y="445">distribution shift</text>
     <text x="565" y="460">(NeurIPS-W 2019)</text>
+    <text x="360" y="622" fill="#777">-W: workshop paper</text>
   </g>
 </svg>
-<figcaption style="text-align:center">-W: workshop paper</figcaption>
 </figure>
 
 **Robot hardware experience:** Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds and Unitree G1 humanoid (calibration with motion capture); simulation with MuJoCo.
@@ -95,7 +95,7 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 **Control and statistics**
 - Learning-based nonlinear observer design, ACC 2023 [[KKL observer]](https://arxiv.org/pdf/2210.01476.pdf); learning opinion dynamics, IFAC 2023 [[paper]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf); robust tube MPC [[code]](https://github.com/smilesun/tube_mpc)
-- Inference for control with probabilistic graphical models, IEEE SSCI 2019 [[tutorial]](https://ieeexplore.ieee.org/document/9003114)
+- Variational inference and probabilistic graphical models for deep reinforcement learning, IEEE SSCI 2019 [[tutorial]](https://ieeexplore.ieee.org/document/9003114)
 - Exploration in reinforcement learning with sparse reward, ICML 2019 [[maxEntropy]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
 
 **Statistics and causality**
