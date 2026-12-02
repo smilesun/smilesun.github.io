@@ -79,32 +79,36 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 **Robot hardware experience:** Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds and Unitree G1 humanoid (calibration with motion capture); simulation with MuJoCo.
 
-## Selected work
+## Questions I work on
 
-**Optimization, control and learning together**
-- Multi-objective output feedback optimization and adaptive control of neural networks, AISTATS 2025 [[M-HOF-Opt]](https://arxiv.org/pdf/2403.13728.pdf)
-- Multi-level optimization over mixed discrete-continuous spaces with reinforcement learning and Bayesian optimization, ECML PKDD 2019 workshop [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+**Can a robot find the globally best motion, not just the best one nearby?**<br>
+A swarm of candidate solutions that agree on a consensus point converges to a global optimum under mild assumptions. [[CBO, RSS 2026]](https://arxiv.org/abs/2602.06868)
 
-**Optimization and control for robotics**
-- Consensus-based global optimization for robotics, RSS 2026 [[paper]](https://arxiv.org/abs/2602.06868)
-- Safe, uncertainty-aware robot-environment interaction with trajectory optimization, IEEE RA-L 2026 [[SURE]](https://arxiv.org/abs/2602.06864)
+**How should a robot move if it does not know exactly when contact will happen?**<br>
+Plan trajectories that branch over the possible contact times and join again afterwards; tested by catching eggs with a robot arm. [[SURE, RA-L 2026]](https://arxiv.org/abs/2602.06864)
 
-**Optimization**
-- Non-convex bilevel optimization with consensus-based particle methods, and its convergence, arXiv 2026 [[CB2O]](https://arxiv.org/abs/2605.19667)
-- Zero-order optimization derived from the Bayesian learning rule, ICRA 2026 Workshop on Optimization for Robotics
+**Among all best solutions of one problem, how do we find the one that is also best for a second goal?**<br>
+Consensus-based particles solve such bilevel problems without gradients, even if they are nonconvex, and with convergence guarantees. [[CB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
 
-**Optimization and statistics**
-- Multi-objective Bayesian optimization for model selection under distribution shift, IntelliSys 2019 [[RFMS]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48)
+**Can feedback control train a neural network with many competing losses?**<br>
+A controller measures each loss and adjusts its weight during training, like a thermostat adjusts the heating. [[M-HOF-Opt, AISTATS 2025]](https://arxiv.org/pdf/2403.13728.pdf)
 
-**Control and statistics**
-- Learning-based nonlinear observer design, ACC 2023 [[KKL observer]](https://arxiv.org/pdf/2210.01476.pdf); learning opinion dynamics, IFAC 2023 [[paper]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf); robust tube MPC [[code]](https://github.com/smilesun/tube_mpc)
-- Variational inference and probabilistic graphical models for deep reinforcement learning, IEEE SSCI 2019 [[tutorial]](https://ieeexplore.ieee.org/document/9003114)
-- Exploration in reinforcement learning with sparse reward, ICML 2019 [[maxEntropy]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
+**Can an algorithm choose the steps of a machine learning pipeline and tune them at the same time?**<br>
+Reinforcement learning chooses the steps, and Bayesian optimization tunes their parameters. [[ReinBo, ECML-W 2019]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
 
-**Statistics and causality**
-- Solution space of causal discovery with unobserved confounding, arXiv 2025 [[paper]](https://arxiv.org/pdf/2503.09194); domain generalization, ICLR 2021 RobustML workshop [[HDUVA]](https://arxiv.org/pdf/2101.09436.pdf)
-- Assessment of deep neural networks under distribution shift, NeurIPS 2019 medical imaging workshop and arXiv 2019 [[paper]](https://arxiv.org/pdf/1906.02972.pdf)
-- Functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf); multi-parameter persistent homology [[code]](https://github.com/smilesun/multi_parameter_persistence_homology_path_learning)
+**How can we see the hidden state of a nonlinear system from its measurements?**<br>
+Physics-informed neural networks learn the coordinates in which an observer becomes simple. [[ACC 2023]](https://arxiv.org/pdf/2210.01476.pdf)
+
+**How does an agent learn to reach many goals, not only those it already reaches often?**<br>
+Reward diversity: maximize the entropy of the achieved goals together with the return. [[ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
+
+**Will a model still work on data from a place it has never seen?**<br>
+Separate what belongs to the domain from what belongs to the class [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf), select models across sites without sharing data [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48), and test under shifts created on purpose [[arXiv 2019]](https://arxiv.org/pdf/1906.02972.pdf).
+
+**How can we test causal discovery fairly if some causes are hidden?**<br>
+Generate test data that covers the whole space of causal models with hidden confounders. [[arXiv 2025]](https://arxiv.org/pdf/2503.09194)
+
+**Also:** variational inference for deep RL [[tutorial, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114), opinion dynamics [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf), robust tube MPC [[code]](https://github.com/smilesun/tube_mpc), functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf), multi-parameter persistent homology [[code]](https://github.com/smilesun/multi_parameter_persistence_homology_path_learning).
 
 Full list: [Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
 
