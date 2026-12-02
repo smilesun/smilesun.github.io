@@ -80,11 +80,12 @@ analytics:
 author:
   name             : "Xudong Sun"
   avatar           : "profile.png"
-  bio              : "Postdoc control theory and causality (KTH, Helmholtz Munich), \ 
+  bio              : "Optimization, control and statistics for robotics (TUM); \
+  postdoc in control (KTH Stockholm, Helmholtz Munich), \
   Dr. rer. nat. (PhD) in Statistics (LMU Munich), \
   MEng in Signal and Information Processing (UCAS), \
   BS in Physics (QDU)"
-  location         : "Munich, Stockholm"
+  location         : "Munich"
   employer         :
   googlescholar    : "https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en"
   email            : "the meaning of my name in English is smilesun.east and I use google's email"
