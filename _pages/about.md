@@ -12,44 +12,55 @@ I work at the intersection of **optimization**, **control theory** and **statist
 I am at the Technical University of Munich (TUM); before that I was a postdoc in decision and control at KTH Stockholm and at Helmholtz Munich, and I hold a PhD in statistics from LMU Munich.
 
 <figure style="margin:1.5em 0;text-align:center">
-<svg viewBox="0 0 640 540" role="img" aria-label="Research map: optimization, control and statistics, with projects at their intersections" style="width:100%;max-width:620px;font-family:inherit">
-  <circle cx="320" cy="180" r="160" fill="#2a78b5" fill-opacity="0.10" stroke="#2a78b5" stroke-width="2"/>
-  <circle cx="220" cy="340" r="160" fill="#c8553d" fill-opacity="0.10" stroke="#c8553d" stroke-width="2"/>
-  <circle cx="420" cy="340" r="160" fill="#3d8c5a" fill-opacity="0.10" stroke="#3d8c5a" stroke-width="2"/>
-  <g font-size="17" font-weight="bold" text-anchor="middle">
-    <text x="320" y="62" fill="#2a78b5">Optimization</text>
-    <text x="150" y="528" fill="#c8553d">Control &amp; robotics</text>
-    <text x="490" y="528" fill="#3d8c5a">Statistics &amp; learning</text>
+<svg viewBox="0 0 720 640" role="img" aria-label="Research map: optimization, control and statistics, with projects at their intersections" style="width:100%;max-width:720px;font-family:inherit">
+  <circle cx="360" cy="220" r="200" fill="#2a78b5" fill-opacity="0.10" stroke="#2a78b5" stroke-width="2"/>
+  <circle cx="260" cy="393" r="200" fill="#c8553d" fill-opacity="0.10" stroke="#c8553d" stroke-width="2"/>
+  <circle cx="460" cy="393" r="200" fill="#3d8c5a" fill-opacity="0.10" stroke="#3d8c5a" stroke-width="2"/>
+  <g font-size="18" font-weight="bold" text-anchor="middle">
+    <text x="360" y="68" fill="#2a78b5">Optimization</text>
+    <text x="190" y="622" fill="#c8553d">Control &amp; robotics</text>
+    <text x="530" y="622" fill="#3d8c5a">Statistics &amp; learning</text>
   </g>
-  <g font-size="12" text-anchor="middle" fill="#333" style="paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round">
-    <text x="320" y="95">global &amp; bilevel optimization,</text>
-    <text x="320" y="111">zero-order methods</text>
-    <text x="250" y="232">CBO for robotics</text>
-    <text x="250" y="247">(RSS 2026),</text>
-    <text x="250" y="262">safe trajectory opt.</text>
-    <text x="250" y="277">(RA-L 2026)</text>
-    <text x="390" y="232">bilevel CB2O,</text>
-    <text x="390" y="247">Bayesian</text>
-    <text x="390" y="262">optimization</text>
-    <text x="320" y="300" font-weight="bold">control theory</text>
-    <text x="320" y="315" font-weight="bold">for neural nets</text>
-    <text x="320" y="330" font-weight="bold">(AISTATS 2025)</text>
-    <text x="320" y="405">observers,</text>
-    <text x="320" y="420">opinion dynamics,</text>
-    <text x="320" y="435">inference for control</text>
-    <text x="160" y="308" font-weight="bold">trained in</text>
-    <text x="160" y="324">nonlinear control, MPC,</text>
-    <text x="160" y="339">formal methods, LMIs,</text>
-    <text x="160" y="354">constrained optimization,</text>
-    <text x="160" y="369">networked control,</text>
-    <text x="160" y="384">power systems,</text>
-    <text x="160" y="399">PDE control, soft robotics</text>
-    <text x="185" y="425" font-weight="bold">robot hardware</text>
-    <text x="185" y="441">Franka Panda, Unitree Z1,</text>
-    <text x="185" y="456">quadrupeds, G1 humanoid</text>
-    <text x="490" y="380">reinforcement</text>
-    <text x="490" y="395">learning (ICML 2019),</text>
-    <text x="490" y="410">causality</text>
+  <g font-size="12.5" text-anchor="middle" fill="#333">
+    <!-- optimization only -->
+    <text x="360" y="105">global &amp; bilevel optimization,</text>
+    <text x="360" y="120">zero-order methods</text>
+    <!-- optimization + control -->
+    <text x="240" y="235">CBO for robotics</text>
+    <text x="240" y="250">(RSS 2026),</text>
+    <text x="240" y="265">safe trajectory opt.</text>
+    <text x="240" y="280">(RA-L 2026)</text>
+    <!-- optimization + statistics -->
+    <text x="480" y="235">bilevel CB2O,</text>
+    <text x="480" y="250">Bayesian opt. for</text>
+    <text x="480" y="265">model selection</text>
+    <!-- all three -->
+    <text x="360" y="297" font-weight="bold">control theory</text>
+    <text x="360" y="312" font-weight="bold">for neural nets</text>
+    <text x="360" y="327" font-weight="bold">(AISTATS 2025)</text>
+    <text x="360" y="350" font-weight="bold">multi-level optimization</text>
+    <text x="360" y="365" font-weight="bold">with RL and Bayesian</text>
+    <text x="360" y="380" font-weight="bold">optimization (ReinBo)</text>
+    <!-- control + statistics -->
+    <text x="360" y="447">inference for control,</text>
+    <text x="360" y="462">opinion dynamics,</text>
+    <text x="360" y="477">sparse-reward RL</text>
+    <text x="360" y="492">(ICML 2019),</text>
+    <text x="360" y="507">observers</text>
+    <!-- control only -->
+    <text x="150" y="372" font-weight="bold">trained in</text>
+    <text x="155" y="388">nonlinear control, MPC,</text>
+    <text x="155" y="403">formal methods, LMIs,</text>
+    <text x="155" y="418">constrained optimization,</text>
+    <text x="155" y="433">networked control,</text>
+    <text x="155" y="448">power systems,</text>
+    <text x="155" y="463">PDE control, soft robotics</text>
+    <text x="185" y="491" font-weight="bold">robot hardware</text>
+    <text x="185" y="507">Franka Panda, Unitree Z1,</text>
+    <text x="185" y="522">quadrupeds, G1 humanoid</text>
+    <!-- statistics only -->
+    <text x="562" y="425">causal discovery,</text>
+    <text x="562" y="440">domain generalization</text>
   </g>
 </svg>
 </figure>
@@ -58,6 +69,10 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 ## Selected work
 
+**Optimization, control and learning together**
+- Multi-objective output feedback optimization and adaptive control of neural networks, AISTATS 2025 [[M-HOF-Opt]](https://arxiv.org/pdf/2403.13728.pdf)
+- Multi-level optimization over mixed discrete-continuous spaces with reinforcement learning and Bayesian optimization [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+
 **Optimization and control for robotics**
 - Consensus-based global optimization for robotics, RSS 2026 [[paper]](https://arxiv.org/abs/2602.06868)
 - Safe, uncertainty-aware robot-environment interaction with trajectory optimization, IEEE RA-L 2026 [[SURE]](https://arxiv.org/abs/2602.06864)
@@ -65,8 +80,7 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 **Optimization and statistics**
 - Non-convex bilevel optimization with consensus-based particle methods, and its convergence [[CB2O]](https://arxiv.org/abs/2605.19667)
-- Multi-objective output feedback optimization and adaptive control of neural networks, AISTATS 2025 [[M-HOF-Opt]](https://arxiv.org/pdf/2403.13728.pdf)
-- Multi-objective Bayesian optimization for model selection under domain shift [[RFMS]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48); multi-level optimization with RL and Bayesian optimization [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+- Multi-objective Bayesian optimization for model selection under domain shift [[RFMS]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48)
 
 **Control and statistics**
 - Learning-based nonlinear observer design [[KKL observer]](https://arxiv.org/pdf/2210.01476.pdf); learning opinion dynamics [[IFAC]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf); robust tube MPC [[code]](https://github.com/smilesun/tube_mpc)
