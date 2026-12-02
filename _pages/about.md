@@ -23,46 +23,55 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
   </g>
   <g font-size="12.5" text-anchor="middle" fill="#333">
     <!-- optimization only -->
-    <text x="360" y="105">global &amp; bilevel optimization,</text>
-    <text x="360" y="120">zero-order methods</text>
+    <text x="360" y="102">global &amp; constrained optimization,</text>
+    <text x="360" y="118">bilevel optimization: CB2O (arXiv 2026),</text>
+    <text x="360" y="134">zero-order optimization (ICRA-W 2026)</text>
     <!-- optimization + control -->
     <text x="240" y="235">CBO for robotics</text>
     <text x="240" y="250">(RSS 2026),</text>
     <text x="240" y="265">safe trajectory opt.</text>
     <text x="240" y="280">(RA-L 2026)</text>
     <!-- optimization + statistics -->
-    <text x="480" y="235">bilevel CB2O,</text>
-    <text x="480" y="250">Bayesian opt. for</text>
-    <text x="480" y="265">model selection</text>
+    <text x="480" y="240">Bayesian opt. for</text>
+    <text x="480" y="255">model selection</text>
+    <text x="480" y="270">(IntelliSys 2019)</text>
     <!-- all three -->
-    <text x="360" y="297" font-weight="bold">control theory</text>
-    <text x="360" y="312" font-weight="bold">for neural nets</text>
-    <text x="360" y="327" font-weight="bold">(AISTATS 2025)</text>
-    <text x="360" y="350" font-weight="bold">multi-level optimization</text>
-    <text x="360" y="365" font-weight="bold">with RL and Bayesian</text>
-    <text x="360" y="380" font-weight="bold">optimization (ReinBo)</text>
+    <text x="360" y="290" font-weight="bold">control theory</text>
+    <text x="360" y="305" font-weight="bold">for neural nets</text>
+    <text x="360" y="320" font-weight="bold">(AISTATS 2025)</text>
+    <text x="360" y="343" font-weight="bold">multi-level optimization</text>
+    <text x="360" y="358" font-weight="bold">with RL and Bayesian</text>
+    <text x="360" y="373" font-weight="bold">optimization: ReinBo</text>
+    <text x="360" y="388" font-weight="bold">(ECML-W 2019)</text>
     <!-- control + statistics -->
-    <text x="360" y="447">inference for control,</text>
-    <text x="360" y="462">opinion dynamics,</text>
-    <text x="360" y="477">sparse-reward RL</text>
-    <text x="360" y="492">(ICML 2019),</text>
-    <text x="360" y="507">observers</text>
+    <text x="360" y="437">inference for control</text>
+    <text x="360" y="451">(SSCI 2019),</text>
+    <text x="360" y="465">nonlinear observers</text>
+    <text x="360" y="479">(ACC 2023),</text>
+    <text x="360" y="493">sparse-reward RL</text>
+    <text x="360" y="507">(ICML 2019),</text>
+    <text x="360" y="521">opinion dynamics</text>
+    <text x="360" y="535">(IFAC 2023)</text>
     <!-- control only -->
-    <text x="150" y="372" font-weight="bold">trained in</text>
-    <text x="155" y="388">nonlinear control, MPC,</text>
-    <text x="155" y="403">formal methods, LMIs,</text>
-    <text x="155" y="418">constrained optimization,</text>
-    <text x="155" y="433">networked control,</text>
-    <text x="155" y="448">power systems,</text>
-    <text x="155" y="463">PDE control, soft robotics</text>
+    <text x="150" y="380" font-weight="bold">trained in</text>
+    <text x="155" y="396">nonlinear control, MPC,</text>
+    <text x="155" y="411">formal methods, LMIs,</text>
+    <text x="155" y="426">networked control,</text>
+    <text x="155" y="441">power systems,</text>
+    <text x="155" y="456">PDE control, soft robotics</text>
     <text x="185" y="491" font-weight="bold">robot hardware</text>
     <text x="185" y="507">Franka Panda, Unitree Z1,</text>
     <text x="185" y="522">quadrupeds, G1 humanoid</text>
     <!-- statistics only -->
-    <text x="562" y="425">causal discovery,</text>
-    <text x="562" y="440">domain generalization</text>
+    <text x="565" y="385">causal discovery</text>
+    <text x="565" y="400">(arXiv 2025),</text>
+    <text x="565" y="415">domain generalization</text>
+    <text x="565" y="430">(ICLR-W 2021),</text>
+    <text x="565" y="445">distribution shift</text>
+    <text x="565" y="460">(NeurIPS-W 2019)</text>
   </g>
 </svg>
+<figcaption style="text-align:center">-W: workshop paper</figcaption>
 </figure>
 
 **Robot hardware experience:** Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds and Unitree G1 humanoid (calibration with motion capture); simulation with MuJoCo.
@@ -71,24 +80,27 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 **Optimization, control and learning together**
 - Multi-objective output feedback optimization and adaptive control of neural networks, AISTATS 2025 [[M-HOF-Opt]](https://arxiv.org/pdf/2403.13728.pdf)
-- Multi-level optimization over mixed discrete-continuous spaces with reinforcement learning and Bayesian optimization [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+- Multi-level optimization over mixed discrete-continuous spaces with reinforcement learning and Bayesian optimization, ECML PKDD 2019 workshop [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
 
 **Optimization and control for robotics**
 - Consensus-based global optimization for robotics, RSS 2026 [[paper]](https://arxiv.org/abs/2602.06868)
 - Safe, uncertainty-aware robot-environment interaction with trajectory optimization, IEEE RA-L 2026 [[SURE]](https://arxiv.org/abs/2602.06864)
+
+**Optimization**
+- Non-convex bilevel optimization with consensus-based particle methods, and its convergence, arXiv 2026 [[CB2O]](https://arxiv.org/abs/2605.19667)
 - Zero-order optimization derived from the Bayesian learning rule, ICRA 2026 Workshop on Optimization for Robotics
 
 **Optimization and statistics**
-- Non-convex bilevel optimization with consensus-based particle methods, and its convergence [[CB2O]](https://arxiv.org/abs/2605.19667)
-- Multi-objective Bayesian optimization for model selection under domain shift [[RFMS]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48)
+- Multi-objective Bayesian optimization for model selection under distribution shift, IntelliSys 2019 [[RFMS]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48)
 
 **Control and statistics**
-- Learning-based nonlinear observer design [[KKL observer]](https://arxiv.org/pdf/2210.01476.pdf); learning opinion dynamics [[IFAC]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf); robust tube MPC [[code]](https://github.com/smilesun/tube_mpc)
-- Inference for control with probabilistic graphical models [[tutorial]](https://ieeexplore.ieee.org/document/9003114)
+- Learning-based nonlinear observer design, ACC 2023 [[KKL observer]](https://arxiv.org/pdf/2210.01476.pdf); learning opinion dynamics, IFAC 2023 [[paper]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf); robust tube MPC [[code]](https://github.com/smilesun/tube_mpc)
+- Inference for control with probabilistic graphical models, IEEE SSCI 2019 [[tutorial]](https://ieeexplore.ieee.org/document/9003114)
 - Exploration in reinforcement learning with sparse reward, ICML 2019 [[maxEntropy]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
 
 **Statistics and causality**
-- Solution space of causal discovery with unobserved confounding [[paper]](https://arxiv.org/pdf/2503.09194); causal domain generalization [[HDUVA]](https://arxiv.org/pdf/2101.09436.pdf)
+- Solution space of causal discovery with unobserved confounding, arXiv 2025 [[paper]](https://arxiv.org/pdf/2503.09194); domain generalization, ICLR 2021 RobustML workshop [[HDUVA]](https://arxiv.org/pdf/2101.09436.pdf)
+- Assessment of deep neural networks under distribution shift, NeurIPS 2019 medical imaging workshop and arXiv 2019 [[paper]](https://arxiv.org/pdf/1906.02972.pdf)
 - Functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf); multi-parameter persistent homology [[code]](https://github.com/smilesun/multi_parameter_persistence_homology_path_learning)
 
 Full list: [Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
