@@ -21,55 +21,58 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
     <text x="190" y="622" fill="#c8553d">Control &amp; robotics</text>
     <text x="530" y="622" fill="#3d8c5a">Statistics &amp; learning</text>
   </g>
-  <g font-size="12.5" text-anchor="middle" fill="#333">
+  <g font-size="12.5" fill="#333">
     <!-- optimization only -->
-    <text x="360" y="102">global &amp; constrained optimization,</text>
-    <text x="360" y="118">bilevel optimization: CB2O (arXiv 2026),</text>
-    <text x="360" y="134">zero-order optimization (ICRA-W 2026)</text>
+    <text x="245" y="98">– global &amp; constrained optimization</text>
+    <text x="245" y="115">– swarm-based multimodal optimization</text>
+    <text x="245" y="132">– bilevel optimization: CB2O (arXiv 2026)</text>
+    <text x="245" y="149">– zero-order optimization (ICRA-W 2026)</text>
     <!-- optimization + control -->
-    <text x="240" y="235">CBO for robotics</text>
-    <text x="240" y="250">(RSS 2026),</text>
-    <text x="240" y="265">safe trajectory opt.</text>
-    <text x="240" y="280">(RA-L 2026)</text>
+    <text x="176" y="238">– CBO for robotics</text>
+    <text x="186" y="253">(RSS 2026)</text>
+    <text x="176" y="268">– safe trajectory opt.</text>
+    <text x="186" y="283">(RA-L 2026)</text>
     <!-- optimization + statistics -->
-    <text x="480" y="240">Bayesian opt. for</text>
-    <text x="480" y="255">model selection</text>
-    <text x="480" y="270">(IntelliSys 2019)</text>
+    <text x="432" y="238">– Bayesian opt. for</text>
+    <text x="442" y="253">model selection</text>
+    <text x="442" y="268">(IntelliSys 2019)</text>
     <!-- all three -->
-    <text x="360" y="290" font-weight="bold">control theory</text>
-    <text x="360" y="305" font-weight="bold">for neural nets</text>
-    <text x="360" y="320" font-weight="bold">(AISTATS 2025)</text>
-    <text x="360" y="343" font-weight="bold">multi-level optimization</text>
-    <text x="360" y="358" font-weight="bold">with RL and Bayesian</text>
-    <text x="360" y="373" font-weight="bold">optimization: ReinBo</text>
-    <text x="360" y="388" font-weight="bold">(ECML-W 2019)</text>
+    <text x="297" y="300" font-weight="bold">– control theory</text>
+    <text x="307" y="315" font-weight="bold">for neural nets</text>
+    <text x="307" y="330" font-weight="bold">(AISTATS 2025)</text>
+    <text x="297" y="352" font-weight="bold">– multi-level optimization</text>
+    <text x="307" y="367" font-weight="bold">with RL and Bayesian</text>
+    <text x="307" y="382" font-weight="bold">optimization: ReinBo</text>
+    <text x="307" y="397" font-weight="bold">(ECML-W 2019)</text>
     <!-- control + statistics -->
-    <text x="360" y="437">variational inference</text>
-    <text x="360" y="451">for deep RL (SSCI 2019),</text>
-    <text x="360" y="465">nonlinear observers</text>
-    <text x="360" y="479">(ACC 2023),</text>
-    <text x="360" y="493">sparse-reward RL</text>
-    <text x="360" y="507">(ICML 2019),</text>
-    <text x="360" y="521">opinion dynamics</text>
-    <text x="360" y="535">(IFAC 2023)</text>
+    <text x="308" y="434" font-size="11.5">– variational inference</text>
+    <text x="318" y="447.5" font-size="11.5">for deep RL (SSCI 2019)</text>
+    <text x="308" y="461" font-size="11.5">– nonlinear observers</text>
+    <text x="318" y="474.5" font-size="11.5">(ACC 2023)</text>
+    <text x="308" y="488" font-size="11.5">– sparse-reward RL</text>
+    <text x="318" y="501.5" font-size="11.5">(ICML 2019)</text>
+    <text x="308" y="515" font-size="11.5">– opinion dynamics</text>
+    <text x="318" y="528.5" font-size="11.5">(IFAC 2023)</text>
     <!-- control only -->
-    <text x="150" y="380" font-weight="bold">trained in</text>
-    <text x="155" y="396">nonlinear control, MPC,</text>
-    <text x="155" y="411">formal methods, LMIs,</text>
-    <text x="155" y="426">networked control,</text>
-    <text x="155" y="441">power systems,</text>
-    <text x="155" y="456">PDE control, soft robotics</text>
-    <text x="185" y="491" font-weight="bold">robot hardware</text>
-    <text x="185" y="507">Franka Panda, Unitree Z1,</text>
-    <text x="185" y="522">quadrupeds, G1 humanoid</text>
+    <text x="95" y="380" font-weight="bold">trained in</text>
+    <text x="95" y="396">– nonlinear control, MPC</text>
+    <text x="95" y="411">– formal methods, LMIs</text>
+    <text x="95" y="426">– networked control</text>
+    <text x="95" y="441">– power systems</text>
+    <text x="95" y="456">– PDE control</text>
+    <text x="95" y="471">– soft robotics</text>
+    <text x="130" y="496" font-weight="bold">robot hardware</text>
+    <text x="130" y="512">– Franka Panda</text>
+    <text x="130" y="527">– Unitree Z1, quadrupeds</text>
+    <text x="130" y="542">– Unitree G1 humanoid</text>
     <!-- statistics only -->
-    <text x="565" y="385">causal discovery</text>
-    <text x="565" y="400">(arXiv 2025),</text>
-    <text x="565" y="415">domain generalization</text>
-    <text x="565" y="430">(ICLR-W 2021),</text>
-    <text x="565" y="445">distribution shift</text>
-    <text x="565" y="460">(NeurIPS-W 2019)</text>
-    <text x="360" y="622" fill="#777">-W: workshop paper</text>
+    <text x="500" y="385">– causal discovery</text>
+    <text x="510" y="400">(arXiv 2025)</text>
+    <text x="500" y="415">– domain generalization</text>
+    <text x="510" y="430">(ICLR-W 2021)</text>
+    <text x="500" y="445">– distribution shift</text>
+    <text x="510" y="460">(NeurIPS-W 2019)</text>
+    <text x="360" y="622" text-anchor="middle" fill="#777">-W: workshop paper</text>
   </g>
 </svg>
 </figure>
