@@ -37,9 +37,16 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
     <text x="320" y="405">observers,</text>
     <text x="320" y="420">opinion dynamics,</text>
     <text x="320" y="435">inference for control</text>
-    <text x="150" y="380">Franka, Unitree</text>
-    <text x="150" y="395">arms, quadrupeds,</text>
-    <text x="150" y="410">humanoid; MuJoCo</text>
+    <text x="160" y="308" font-weight="bold">trained in</text>
+    <text x="160" y="324">nonlinear control, MPC,</text>
+    <text x="160" y="339">formal methods, LMIs,</text>
+    <text x="160" y="354">constrained optimization,</text>
+    <text x="160" y="369">networked control,</text>
+    <text x="160" y="384">power systems,</text>
+    <text x="160" y="399">PDE control, soft robotics</text>
+    <text x="185" y="425" font-weight="bold">robot hardware</text>
+    <text x="185" y="441">Franka Panda, Unitree Z1,</text>
+    <text x="185" y="456">quadrupeds, G1 humanoid</text>
     <text x="490" y="380">reinforcement</text>
     <text x="490" y="395">learning (ICML 2019),</text>
     <text x="490" y="410">causality</text>
@@ -47,13 +54,14 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 </svg>
 </figure>
 
+**Robot hardware experience:** Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds and Unitree G1 humanoid (calibration with motion capture); simulation with MuJoCo.
+
 ## Selected work
 
 **Optimization and control for robotics**
 - Consensus-based global optimization for robotics, RSS 2026 [[paper]](https://arxiv.org/abs/2602.06868)
 - Safe, uncertainty-aware robot-environment interaction with trajectory optimization, IEEE RA-L 2026 [[SURE]](https://arxiv.org/abs/2602.06864)
 - Zero-order optimization derived from the Bayesian learning rule, ICRA 2026 Workshop on Optimization for Robotics
-- Hands-on: Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds, Unitree G1 humanoid (motion-capture calibration), MuJoCo
 
 **Optimization and statistics**
 - Non-convex bilevel optimization with consensus-based particle methods, and its convergence [[CB2O]](https://arxiv.org/abs/2605.19667)
