@@ -10,8 +10,7 @@ redirect_from:
 
 I work at the intersection of **optimization**, **control theory** and **statistics**, with applications in **robotics** and data-driven decision making.
 I am at the Technical University of Munich (TUM); before that I was a postdoc in decision and control at KTH Stockholm and at Helmholtz Munich, and I hold a PhD in statistics from LMU Munich.
-
-With transdisciplinary expertise in statistics, software engineering, (multi-objective) optimization and control theory, my research perspective lies in experimental design, data driven control and sequential decision making for precision medicine and robotics applications.
+I am interested in experimental design, data-driven control and sequential decision making for precision medicine and robotics applications.
 
 *Keywords: causality, Bayes, reinforcement learning, software engineering, optimization and control*
 
