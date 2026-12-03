@@ -194,4 +194,4 @@ I am also an open source software developer (R, Python, C++, Java) for machine l
 
 I teach *Fundamental Algorithms* with C++ implementations at TUM. Since 2021, I have been a continuous reviewer for AI conferences like ICML, ICLR and NeurIPS, and more recently also for T-RO and CoRL in robotics.
 
-During my free time, I like exploring nature with friends and enjoy various sports (e.g. table tennis, badminton, swimming, entry level martial arts).
+During my free time, I like exploring nature with friends and enjoy various sports.
