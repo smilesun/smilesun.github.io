@@ -184,8 +184,14 @@ The papers in the figure above are clickable; for more research activities, see 
 
 I value the role of algebraic statistics and differential geometry in my research.
 
-## Software, teaching and service
+## Software design and engineering
 
-I am also an open source software developer (R, Python, C++, Java) for machine learning and reinforcement learning, [see my GitHub](https://github.com/smilesun). I teach *Fundamental Algorithms* (C++) at TUM. Since 2021, I have been a continuous reviewer for AI conferences like ICML, ICLR and NeurIPS, and more recently also for T-RO and CoRL in robotics.
+I value software design. Before the era of large language models, I independently designed [DomainLab](https://github.com/marrlab/DomainLab) (domain generalization), followed by [causalSpyne](https://github.com/marrlab/causalspyne) (causal data synthesis), both with a carefully planned architecture based on software design patterns. During my PhD, our research group maintained several open-source software packages. I care about clean architecture, tests and reproducibility, and I am also interested in model checking and software safety.
+
+I am also an open source software developer (R, Python, C++, Java) for machine learning and reinforcement learning, [see my GitHub](https://github.com/smilesun).
+
+## Teaching and service
+
+I teach *Fundamental Algorithms* with C++ implementations at TUM. Since 2021, I have been a continuous reviewer for AI conferences like ICML, ICLR and NeurIPS, and more recently also for T-RO and CoRL in robotics.
 
 During my free time, I like exploring nature with friends and enjoy various sports (e.g. table tennis, badminton, swimming, entry level martial arts).
