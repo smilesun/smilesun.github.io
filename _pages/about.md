@@ -11,6 +11,10 @@ redirect_from:
 I work at the intersection of **optimization**, **control theory** and **statistics**, with applications in **robotics** and data-driven decision making.
 I am at the Technical University of Munich (TUM); before that I was a postdoc in decision and control at KTH Stockholm and at Helmholtz Munich, and I hold a PhD in statistics from LMU Munich.
 
+With transdisciplinary expertise in statistics, software engineering, (multi-objective) optimization and control theory, my research perspective lies in experimental design, data driven control and sequential decision making for precision medicine and robotics applications.
+
+*Keywords: causality, Bayes, reinforcement learning, software engineering, optimization and control*
+
 <figure style="margin:1.5em 0;text-align:center">
 <svg viewBox="0 0 720 640" role="group" aria-label="Research map: optimization, control and statistics, with projects at their intersections" style="width:100%;max-width:720px;font-family:inherit">
   <circle cx="360" cy="220" r="200" fill="#2a78b5" fill-opacity="0.10" stroke="#2a78b5" stroke-width="2"/>
@@ -107,39 +111,81 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
 
 ## Questions I work on
 
+### Global optimization and robotics
+
 **Can a robot find the globally best motion, not just the best one nearby?**<br>
-A swarm of candidate solutions that agree on a consensus point converges to a global optimum under mild assumptions. [[CBO, RSS 2026]](https://arxiv.org/abs/2602.06868)
+Consensus-based global optimization for robotics: a swarm of candidate solutions that agree on a consensus point converges to a global optimum under mild assumptions. [[CBO, RSS 2026]](https://arxiv.org/abs/2602.06868)
 
 **How should a robot move if it does not know exactly when contact will happen?**<br>
-Plan trajectories that branch over the possible contact times and join again afterwards; tested by catching eggs with a robot arm. [[SURE, RA-L 2026]](https://arxiv.org/abs/2602.06864)
+Robust trajectory planning for contact-time uncertainty: trajectories branch over the possible contact times and join again afterwards; tested by catching eggs with a robot arm. [[SURE, RA-L 2026]](https://arxiv.org/abs/2602.06864)
 
 **Among all best solutions of one problem, how do we find the one that is also best for a second goal?**<br>
-Consensus-based particles solve such bilevel problems without gradients, even if they are nonconvex, and with convergence guarantees. [[CB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
+Zero-order nonconvex bilevel optimization: consensus-based particles solve such problems without gradients and with convergence guarantees. [[CB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
 
-**If the lower-level problem is so nonconvex that we cannot trust its solution, can control theory help to overcome local minima?**<br>
-Turn the constraints into soft ones and let a feedback controller adapt their weights during training: this reshapes the loss landscape, so that the optimizer can leave a local minimum. [[M-HOF-Opt, AISTATS 2025]](https://arxiv.org/pdf/2403.13728.pdf)
+### Data driven decision and control
 
-**In multi-level optimization, what if discrete and continuous decision variables are mixed across the levels?**<br>
-Combine reinforcement learning with Bayesian optimization: one chooses the discrete structure, the other tunes the level below, for example the steps of a machine learning pipeline and their parameters. [[ReinBo, ECML-W 2019]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
+**If a problem is so nonconvex that we cannot trust its solution, can control theory help to overcome local minima?**<br>
+Multi-objective output feedback optimization and adaptive control with uncertain plant models (e.g. deep neural networks): a feedback controller adapts the weights of the soft constraints during training, which reshapes the loss landscape, so that the optimizer can leave a local minimum. [[M-HOF-Opt, AISTATS 2025]](https://arxiv.org/pdf/2403.13728.pdf)
 
-**How can we see the hidden state of a nonlinear system from its measurements?**<br>
-Physics-informed neural networks learn the coordinates in which an observer becomes simple. [[ACC 2023]](https://arxiv.org/pdf/2210.01476.pdf)
+**What if discrete and continuous decisions are mixed across the levels of an optimization problem?**<br>
+Multi-level optimization with hypothesis posterior for continuous-discrete hybrid space optimization using RL and Bayesian Optimization. [[ReinBo, ECML-W 2019]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7)
 
-**How does an agent learn to reach many goals, not only those it already reaches often?**<br>
-Reward diversity: maximize the entropy of the achieved goals together with the return. [[ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
+**How does an agent learn to reach many goals if it is rarely rewarded?**<br>
+Exploration in reinforcement learning with sparse reward: maximize the entropy of the achieved goals together with the return [[maxEntropy, ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf), [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7).
 
-**Will a model still work on data from a place it has never seen?**<br>
-Separate what belongs to the domain from what belongs to the class [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf), select models across sites without sharing data [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48), and test under shifts created on purpose [[SSCI 2019]](https://arxiv.org/pdf/1906.02972.pdf).
+**Can we treat control as a problem of probabilistic inference?**<br>
+Understanding inference for control with Probabilistic Graphical Models. [[Tutorial Paper, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114)
+
+**How can a controller respect its constraints in spite of disturbances, also in high dimensions?**<br>
+High dimensional Robust Model Predictive Control. [[tubeMPC]](https://github.com/smilesun/tube_mpc)
+
+**How can we compare the shape of data if it depends on more than one parameter?**<br>
+Optimal path learning for multi-parameter persistent homology (Topological Data Analysis). [[arXiv 2025]](https://arxiv.org/abs/2507.23762)
+
+### Causality, out of distribution generalization
 
 **How can we test causal discovery fairly if some causes are hidden?**<br>
-Generate test data that covers the whole space of causal models with hidden confounders. [[arXiv 2025]](https://arxiv.org/pdf/2503.09194)
+Solution space analysis of causal discovery with unobserved confounding [[arXiv 2025]](https://arxiv.org/pdf/2503.09194); ancestral data synthesis for approximate causal discovery and abstraction with hidden confounders [[causalSpyne]](https://github.com/marrlab/causalspyne).
 
-**Also:** variational inference for deep RL [[tutorial, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114), opinion dynamics [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf), robust tube MPC [[code]](https://github.com/smilesun/tube_mpc), functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf), multi-parameter persistent homology [[arXiv 2025]](https://arxiv.org/abs/2507.23762).
+**Will a model still work on data from a place it has never seen?**<br>
+Causal and variational inference based domain generalization for deep learning [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf); Bayesian neural network does not generalize [[SSCI 2019]](https://arxiv.org/pdf/1906.02972.pdf).
 
-The papers in the figure above are clickable; full list: [Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
+**How do we choose a model across sites that cannot share their data?**<br>
+Multi-objective Bayesian optimization for distributed model selection under domain shift. [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48)
 
-## Software and teaching
+**How can software make constrained deep learning easy to extend and to compare?**<br>
+Open source modular software design for constraint optimization in deep learning. [[DomainLab]](https://github.com/marrlab/DomainLab)
 
-Open-source research software with a planned architecture: [DomainLab](https://github.com/marrlab/DomainLab) (domain generalization) and [causalSpyne](https://github.com/marrlab/causalspyne) (causal data synthesis); more on [GitHub](https://github.com/smilesun). I teach *Fundamental Algorithms* (C++) at TUM and review for ICML, ICLR and NeurIPS.
+### Learning sequential data and identification of dynamic systems
 
-In my free time I enjoy nature with friends, table tennis, badminton, swimming and martial arts.
+**How can we see the hidden state of a nonlinear system from its measurements?**<br>
+Learning based non-linear observer design for dynamic systems: physics-informed neural networks learn the coordinates in which an observer becomes simple. [[KKL observer, ACC 2023]](https://arxiv.org/pdf/2210.01476.pdf)
+
+**Who influences whom in a network, and how do opinions change?**<br>
+Learning opinion dynamics. [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf)
+
+**How can a learned model respect the physics of the system?**<br>
+Port-Hamiltonian modeling, learning and control (e.g. bio-chemical reaction networks).
+
+**How do we learn from data that are whole curves instead of single numbers?**<br>
+Generalized Additive Model for Functional Data Analysis. [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf)
+
+The papers in the figure above are clickable; for more research activities, see [my Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
+
+## Training in system, optimization and control theory
+
+- formal methods, nonlinear control
+- nonlinear constraint optimization, LMI
+- networked optimization and control, opinion dynamics
+- model predictive control
+- power system optimization and control
+- infinite dimensional control (PDE)
+- (soft) robotics
+
+I value the role of algebraic statistics and differential geometry in my research.
+
+## Software, teaching and service
+
+I am also an open source software developer (R, Python, C++, Java) for machine learning and reinforcement learning, [see my GitHub](https://github.com/smilesun). I teach *Fundamental Algorithms* (C++) at TUM. Since 2021, I have been a continuous reviewer for AI conferences like ICML, ICLR and NeurIPS, and more recently also for T-RO and CoRL in robotics.
+
+During my free time, I like exploring nature with friends and enjoy various sports (e.g. table tennis, badminton, swimming, entry level martial arts).
