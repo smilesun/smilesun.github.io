@@ -172,16 +172,6 @@ Generalized Additive Model for Functional Data Analysis. [[mlrFDA]](https://arxi
 
 The papers in the figure above are clickable; for more research activities, see [my Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
 
-## Training in system, optimization and control theory
-
-- formal methods, nonlinear control
-- nonlinear constraint optimization, LMI
-- networked optimization and control, opinion dynamics
-- model predictive control
-- power system optimization and control
-- infinite dimensional control (PDE)
-- (soft) robotics
-
 I value the role of algebraic statistics and differential geometry in my research.
 
 ## Software design and engineering
