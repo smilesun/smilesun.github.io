@@ -186,7 +186,7 @@ I value the role of algebraic statistics and differential geometry in my researc
 
 ## Software design and engineering
 
-I value software design. Before the era of large language models, I independently designed [DomainLab](https://github.com/marrlab/DomainLab) (domain generalization), followed by [causalSpyne](https://github.com/marrlab/causalspyne) (causal data synthesis), both with a carefully planned architecture based on software design patterns. During my PhD, our research group maintained several open-source software packages in R. I care about clean architecture, tests and reproducibility, and I am also interested in model checking and software safety. For more, see [my GitHub](https://github.com/smilesun).
+I value software design. Before the era of large language models, I independently designed [DomainLab](https://github.com/marrlab/DomainLab), followed by [causalSpyne](https://github.com/marrlab/causalspyne), both with a carefully planned architecture based on software design patterns. During my PhD, our research group maintained several open-source software packages in R. I care about clean architecture, tests and reproducibility, and I am also interested in model checking and software safety. For more, see [my GitHub](https://github.com/smilesun).
 
 ## Teaching and service
 
