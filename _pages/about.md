@@ -30,7 +30,7 @@ With transdisciplinary expertise in statistics, software engineering, (multi-obj
     <text x="245" y="98">– global &amp; constrained optimization</text>
     <text x="245" y="115">– swarm-based multimodal optimization</text>
     <a href="https://arxiv.org/abs/2605.19667">
-    <text x="245" y="132">– bilevel optimization: CB2O (arXiv 2026)</text>
+    <text x="245" y="132">– bilevel optimization: SCB2O (arXiv 2026)</text>
     </a>
     <text x="245" y="149">– zero-order optimization (ICRA-W 2026)</text>
     <!-- optimization + control -->
@@ -78,17 +78,21 @@ With transdisciplinary expertise in statistics, software engineering, (multi-obj
     <text x="318" y="528.5" font-size="11.5">(IFAC 2023)</text>
     </a>
     <!-- control only -->
-    <text x="95" y="380" font-weight="bold">trained in</text>
-    <text x="95" y="396">– nonlinear control, MPC</text>
-    <text x="95" y="411">– formal methods, LMIs</text>
-    <text x="95" y="426">– networked control</text>
-    <text x="95" y="441">– power systems</text>
-    <text x="95" y="456">– PDE control</text>
-    <text x="95" y="471">– soft robotics</text>
-    <text x="130" y="496" font-weight="bold">robot hardware</text>
-    <text x="130" y="512">– Franka Panda</text>
-    <text x="130" y="527">– Unitree Z1, quadrupeds</text>
-    <text x="130" y="542">– Unitree G1 humanoid</text>
+    <text x="95" y="345" font-size="11.5" font-weight="bold">trained in</text>
+    <text x="95" y="359" font-size="11.5">– nonlinear control</text>
+    <text x="95" y="373" font-size="11.5">– formal methods, LMIs</text>
+    <text x="95" y="387" font-size="11.5">– social dynamics</text>
+    <text x="95" y="401" font-size="11.5">– PDE control, power systems</text>
+    <text x="95" y="415" font-size="11.5">– tube / learning-based MPC</text>
+    <text x="95" y="429" font-size="11.5">– networked, distributed opt.</text>
+    <text x="95" y="443" font-size="11.5">– biological systems</text>
+    <text x="95" y="457" font-size="11.5">– port-Hamiltonian systems</text>
+    <text x="95" y="471" font-size="11.5">– soft and aerial robotics</text>
+    <text x="95" y="485" font-size="11.5">– spacecraft control</text>
+    <text x="150" y="508" font-size="11.5" font-weight="bold">robot hardware</text>
+    <text x="150" y="522" font-size="11.5">– Franka Panda</text>
+    <text x="150" y="536" font-size="11.5">– Unitree Z1, quadrupeds</text>
+    <text x="150" y="550" font-size="11.5">– Unitree G1 humanoid</text>
     <!-- statistics only -->
     <a href="https://arxiv.org/abs/2503.09194">
     <text x="500" y="385">– causal discovery</text>
@@ -120,7 +124,7 @@ Consensus-based global optimization for robotics: a swarm of candidate solutions
 Robust trajectory planning for contact-time uncertainty: trajectories branch over the possible contact times and join again afterwards; tested by catching eggs with a robot arm. [[SURE, RA-L 2026]](https://arxiv.org/abs/2602.06864)
 
 **Among all best solutions of one problem, how do we find the one that is also best for a second goal?**<br>
-Zero-order nonconvex bilevel optimization: consensus-based particles solve such problems without gradients and with convergence guarantees. [[CB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
+Zero-order nonconvex bilevel optimization: particles with a soft consensus solve such problems without gradients and with convergence guarantees. [[SCB2O, arXiv 2026]](https://arxiv.org/abs/2605.19667)
 
 ### Data driven decision and control
 
@@ -163,9 +167,6 @@ Learning based non-linear observer design for dynamic systems: physics-informed 
 
 **Who influences whom in a network, and how do opinions change?**<br>
 Learning opinion dynamics. [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf)
-
-**How can a learned model respect the physics of the system?**<br>
-Port-Hamiltonian modeling, learning and control (e.g. bio-chemical reaction networks).
 
 **How do we learn from data that are whole curves instead of single numbers?**<br>
 Generalized Additive Model for Functional Data Analysis. [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf)
