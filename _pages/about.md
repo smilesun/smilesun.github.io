@@ -11,8 +11,7 @@ redirect_from:
 I work at the intersection of **optimization**, **control theory** and **statistics**, with applications in **robotics** and data-driven decision making.
 I am at the Technical University of Munich (TUM); before that I was a postdoc in decision and control at KTH Stockholm and at Helmholtz Munich, and I hold a PhD in statistics from LMU Munich.
 I am interested in experimental design, data-driven control and sequential decision making for precision medicine and robotics applications.
-
-*Keywords: causality, Bayes, reinforcement learning, software engineering, optimization and control*
+I am also interested in topology, with a paper on [multi-parameter persistent homology](https://arxiv.org/abs/2507.23762), and I value the role of algebraic statistics and differential geometry in my research.
 
 <figure style="margin:1.5em 0;text-align:center">
 <svg viewBox="0 0 720 640" role="group" aria-label="Research map: optimization, control and statistics, with projects at their intersections" style="width:100%;max-width:720px;font-family:inherit">
@@ -171,8 +170,6 @@ Learning opinion dynamics. [[IFAC 2023]](https://people.kth.se/~kallej/papers/ne
 Generalized Additive Model for Functional Data Analysis. [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf)
 
 The papers in the figure above are clickable; for more research activities, see [my Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
-
-I value the role of algebraic statistics and differential geometry in my research.
 
 ## Software design and engineering
 
