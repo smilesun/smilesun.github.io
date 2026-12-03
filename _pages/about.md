@@ -137,8 +137,8 @@ Multi-level optimization with hypothesis posterior for continuous-discrete hybri
 **How does an agent learn to reach many goals if it is rarely rewarded?**<br>
 Exploration in reinforcement learning with sparse reward: maximize the entropy of the achieved goals together with the return [[maxEntropy, ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf), [[ReinBo]](https://link.springer.com/chapter/10.1007/978-3-030-43823-4_7).
 
-**Can we treat control as a problem of probabilistic inference?**<br>
-Understanding inference for control with Probabilistic Graphical Models, using variational inference for deep reinforcement learning. [[Tutorial Paper, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114)
+**Can we treat control as a problem of variational inference for deep reinforcement learning?**<br>
+Understanding inference for control with Probabilistic Graphical Models. [[Tutorial Paper, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114)
 
 **How can a controller respect its constraints in spite of disturbances, also in high dimensions?**<br>
 High dimensional Robust Model Predictive Control. [[tubeMPC]](https://github.com/smilesun/tube_mpc)
