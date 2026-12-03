@@ -109,9 +109,11 @@ I am also interested in topology, with a paper on [multi-parameter persistent ho
 </svg>
 </figure>
 
+The papers in the figure above are clickable; for more research activities, see [my Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
+
 **Robot hardware experience:** Franka Panda (ROS1, force and impedance control), Unitree Z1 arm, Unitree quadrupeds and Unitree G1 humanoid (calibration with motion capture); simulation with MuJoCo.
 
-## Questions I work on
+## Some research questions I work on
 
 ### Global optimization and robotics
 
@@ -168,8 +170,6 @@ Learning opinion dynamics. [[IFAC 2023]](https://people.kth.se/~kallej/papers/ne
 
 **How do we learn from data that are whole curves instead of single numbers?**<br>
 Generalized Additive Model for Functional Data Analysis. [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf)
-
-The papers in the figure above are clickable; for more research activities, see [my Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
 
 ## Software design and engineering
 
