@@ -96,7 +96,7 @@ I am at the Technical University of Munich (TUM); before that I was a postdoc in
     </a>
     <a href="https://arxiv.org/abs/1906.02972">
     <text x="500" y="445">– distribution shift</text>
-    <text x="510" y="460">(NeurIPS-W 2019)</text>
+    <text x="510" y="460">(SSCI 2019)</text>
     </a>
     <text x="360" y="622" text-anchor="middle" fill="#777">-W: workshop paper</text>
   </g>
@@ -129,12 +129,12 @@ Physics-informed neural networks learn the coordinates in which an observer beco
 Reward diversity: maximize the entropy of the achieved goals together with the return. [[ICML 2019]](http://proceedings.mlr.press/v97/zhao19d/zhao19d.pdf)
 
 **Will a model still work on data from a place it has never seen?**<br>
-Separate what belongs to the domain from what belongs to the class [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf), select models across sites without sharing data [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48), and test under shifts created on purpose [[arXiv 2019]](https://arxiv.org/pdf/1906.02972.pdf).
+Separate what belongs to the domain from what belongs to the class [[HDUVA, ICLR-W 2021]](https://arxiv.org/pdf/2101.09436.pdf), select models across sites without sharing data [[RFMS, IntelliSys 2019]](https://link.springer.com/chapter/10.1007/978-3-030-29516-5_48), and test under shifts created on purpose [[SSCI 2019]](https://arxiv.org/pdf/1906.02972.pdf).
 
 **How can we test causal discovery fairly if some causes are hidden?**<br>
 Generate test data that covers the whole space of causal models with hidden confounders. [[arXiv 2025]](https://arxiv.org/pdf/2503.09194)
 
-**Also:** variational inference for deep RL [[tutorial, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114), opinion dynamics [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf), robust tube MPC [[code]](https://github.com/smilesun/tube_mpc), functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf), multi-parameter persistent homology [[code]](https://github.com/smilesun/multi_parameter_persistence_homology_path_learning).
+**Also:** variational inference for deep RL [[tutorial, SSCI 2019]](https://ieeexplore.ieee.org/document/9003114), opinion dynamics [[IFAC 2023]](https://people.kth.se/~kallej/papers/network_ifac23xing.pdf), robust tube MPC [[code]](https://github.com/smilesun/tube_mpc), functional data analysis [[mlrFDA]](https://arxiv.org/pdf/1911.07511.pdf), multi-parameter persistent homology [[arXiv 2025]](https://arxiv.org/abs/2507.23762).
 
 The papers in the figure above are clickable; full list: [Google Scholar](https://scholar.google.de/citations?user=FnWKUqYAAAAJ&hl=en).
 
